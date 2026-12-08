@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.watch.escape.demo",
+    "restype": "quick_app",
+    "name": "密室躲猫猫",
+    "description": "一款恐怖躲藏游戏，特别好玩。",
+    "preview": [
+      "media/1000013307.png",
+      "media/1000013308.png",
+      "media/1000013309.png"
+    ],
+    "icon": "media/1000013305.png",
+    "cover": "media/1000013306.png",
+    "author": [
+      {
+        "name": "ww9404",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band10_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmb10nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band10_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmb10p": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band10Pro_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmb11": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band11_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmb11nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band11_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmb9": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band9_install-1.rpk",
+      "versionCode": 160
+    },
+    "xmws3": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_S4_install-10.rpk",
+      "versionCode": 160
+    },
+    "xmws441": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_S4_install-10.rpk",
+      "versionCode": 160
+    },
+    "xmws4": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_S4_install-10.rpk",
+      "versionCode": 160
+    },
+    "xmws541": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_S4_install-10.rpk",
+      "versionCode": 160
+    },
+    "xmws5": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_S4_install-10.rpk",
+      "versionCode": 160
+    },
+    "xmb9p": {
+      "version": "1.6.0",
+      "file_name": "downloads/escape_Band9Pro_install-2.rpk",
+      "versionCode": 160
+    }
+  },
+  "ext": {}
+}
